@@ -1,0 +1,1 @@
+import{q as r,h as n}from"./index-CGSzbotD.js";const s={id:"user_001",nickname:"我",avatar:"",isLogin:!0};function e(){const e=r("current_user");return e||(n("current_user",s),s)}function t(r){n("current_user",r)}export{e as g,t as s};

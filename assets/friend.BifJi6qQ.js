@@ -1,0 +1,1 @@
+import{q as n,h as t}from"./index-CGSzbotD.js";const i="friend_list";function s(){return n(i)||[]}function r(n){return s().includes(n)}function e(n){const r=s(),e=r.indexOf(n);return e>-1?(r.splice(e,1),t(i,r),!1):(r.unshift(n),t(i,r),!0)}export{s as g,r as i,e as t};

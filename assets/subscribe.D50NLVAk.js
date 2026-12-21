@@ -1,0 +1,1 @@
+import{q as n,h as s}from"./index-CGSzbotD.js";const t="subscribed_authors";function i(){return n(t)||[]}function r(n){return i().includes(n)}function u(n){const r=i(),u=r.indexOf(n);return u>-1?(r.splice(u,1),s(t,r),!1):(r.unshift(n),s(t,r),!0)}export{i as g,r as i,u as t};
